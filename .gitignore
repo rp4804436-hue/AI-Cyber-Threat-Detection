@@ -1,0 +1,14 @@
+# Ignore the virtual environment
+venv/
+.venv/
+env/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+
+# Ignore the large datasets
+data/*.csv
+
+# Ignore the trained models (optional, usually recommended)
+models/*.pkl
